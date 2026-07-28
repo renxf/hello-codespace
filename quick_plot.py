@@ -9,6 +9,6 @@ plt.rcParams['axes.unicode_minus'] = False
 
 # 最简单的图表
 plt.plot([1, 2, 3, 4], [1, 4, 9, 16], 'ro-')
-plt.title('快速测试')
-plt.savefig('test1.png')
-print("✅ 图片已保存为 test1.png，请点击左侧文件查看")
+plt.title('Fast testing')
+plt.savefig('test.png')
+print("✅ 图片已保存为 test.png，请点击左侧文件查看")
